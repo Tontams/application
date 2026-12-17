@@ -1,0 +1,23 @@
+# Déploiement sur Render (offre gratuite) : https://render.com
+# Render lit ce fichier (Blueprint) et crée le service automatiquement.
+services:
+  - type: web
+    name: legema
+    runtime: node
+    plan: free
+    region: frankfurt
+    # Le seed crée les comptes de démonstration dans la base livrée avec le service.
+    # Offre gratuite : le disque n'est pas persistant, la base revient à cet état
+    # à chaque redémarrage ou redéploiement.
+    buildCommand: npm ci && npm run seed
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "22"
+      - key: TRUST_PROXY
+        value: "1"
+      - key: JWT_SECRET
+        generateValue: true
