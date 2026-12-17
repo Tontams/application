@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1f3d2b">
+<title>Legema — Administration</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body class="admin-body">
+
+<div class="admin-layout" id="admin-layout" hidden>
+  <aside class="admin-sidebar">
+    <a href="#/" class="admin-brand"><span aria-hidden="true">🥬</span> Legema <small>Admin</small></a>
+    <nav class="admin-nav" id="admin-nav" aria-label="Administration"></nav>
+    <div class="admin-sidebar-foot">
+      <a href="/" class="admin-foot-link">↗ Voir le site</a>
+      <div id="admin-user" class="admin-user"></div>
+    </div>
+  </aside>
+  <main class="admin-main" id="admin-main"></main>
+</div>
+
+<main id="admin-login" class="admin-login" hidden></main>
+
+<div id="toast-container" role="status" aria-live="polite"></div>
+
+<script src="/js/core.js" defer></script>
+<script src="/admin/admin.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Legema : commandez vos légumes frais à Ouagadougou, payez en mobile money et suivez la livraison.">
+<meta name="theme-color" content="#1f3d2b">
+<title>Legema — Légumes frais livrés chez vous</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="#/" class="brand">
+      <span class="brand-mark">🥬</span>
+      <span class="brand-name">Legema</span>
+    </a>
+    <nav class="main-nav">
+      <a href="#/catalogue">Catalogue</a>
+      <a href="#/abonnement">Panier hebdo</a>
+      <a href="#/commandes" id="nav-orders">Mes commandes</a>
+      <a href="/admin/" id="nav-admin" style="display:none;">⚙ Administration</a>
+    </nav>
+    <div class="topbar-actions">
+      <button class="lang-toggle" id="lang-toggle" title="Changer de langue">FR / EN</button>
+      <a href="#/panier" class="cart-btn" id="cart-btn" aria-label="Panier">
+        <span aria-hidden="true">🧺</span>
+        <span id="cart-count">0</span>
+      </a>
+      <div id="auth-area"></div>
+    </div>
+  </div>
+</header>
+
+<main id="app"></main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark">🥬</span> Legema
+      <p>La fraîcheur du marché, livrée en un clic.<br>Ouagadougou — Burkina Faso</p>
+    </div>
+    <div class="footer-col">
+      <h4>Paiements</h4>
+      <p>Orange Money · Moov Money · Telecel Money · Wave</p>
+    </div>
+    <div class="footer-col">
+      <h4>Partenaire logistique</h4>
+      <p>Groupements NAAM — 600 000+ producteurs, 4 000 antennes locales</p>
+    </div>
+  </div>
+</footer>
+
+<div id="toast-container" role="status" aria-live="polite"></div>
+
+<script src="/js/core.js" defer></script>
+<script src="/js/app.js" defer></script>
+</body>
+</html>

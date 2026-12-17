@@ -1,0 +1,5 @@
+node_modules/
+.env
+db/legema.db
+db/legema.db-wal
+db/legema.db-shm
